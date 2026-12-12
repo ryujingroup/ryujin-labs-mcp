@@ -84,11 +84,13 @@ claude mcp add --transport http ryujin-labs https://www.ryujinlabs.org/api/mcp
 | `search_startups` | Search over 20,000 startups by name, sector, country and stage |
 | `get_startup` | One startup by its page name |
 | `search_jobs` | Open roles at startups, by role and place |
+| `get_job` | One role in full, with the apply link |
 | `list_perks` | Founder perks from companies like AWS, Stripe and Notion |
 | `search_startup_credits` | Startup credit programs, each verified with its rules |
 | `get_startup_credit` | One credit program in full |
 | `check_startup_credits` | The credit programs a startup likely qualifies for |
 | `upcoming_events` | Founder events, in person and online |
+| `get_event` | One event in full: venue, agenda, registration |
 | `latest_news` | The latest founder news from Ryujin Labs |
 
 ### Prompts
