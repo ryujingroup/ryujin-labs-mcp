@@ -34,7 +34,7 @@
 
 ## What you can ask
 
-- "Find AI startups in Sydney."
+- "Find AI startups in San Francisco."
 - "Which startup credit programs can a pre-seed SaaS company get without an investor?"
 - "Show remote engineering jobs at startups."
 - "What founder events are on in London this month?"
