@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://cursor.com/install-mcp?name=ryujin-labs&config=eyJ1cmwiOiJodHRwczovL3d3dy5yeXVqaW5sYWJzLm9yZy9hcGkvbWNwIn0%3D"><img src="https://cursor.com/deeplink/mcp-install-dark.svg" alt="Add to Cursor" height="32"></a>
+  <a href="https://cursor.com/install-mcp?name=ryujin-labs&config=eyJ1cmwiOiJodHRwczovL3d3dy5yeXVqaW5sYWJzLm9yZy9hcGkvbWNwIn0%3D"><img src="https://img.shields.io/badge/Grok_Build-Add_Server-000000?style=flat-square" alt="Add to Grok Build" height="32"></a>
   <a href="https://vscode.dev/redirect/mcp/install?name=ryujin-labs&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fwww.ryujinlabs.org%2Fapi%2Fmcp%22%7D"><img src="https://img.shields.io/badge/VS_Code-Install_Server-0098FF?style=flat-square&logo=visualstudiocode&logoColor=white" alt="Install in VS Code" height="32"></a>
   <a href="https://insiders.vscode.dev/redirect/mcp/install?name=ryujin-labs&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fwww.ryujinlabs.org%2Fapi%2Fmcp%22%7D&quality=insiders"><img src="https://img.shields.io/badge/VS_Code_Insiders-Install_Server-24bfa5?style=flat-square&logo=visualstudiocode&logoColor=white" alt="Install in VS Code Insiders" height="32"></a>
 </p>
@@ -56,9 +56,9 @@ Settings, Connectors, Add custom connector, then paste the server URL.
 claude mcp add --transport http ryujin-labs https://www.ryujinlabs.org/api/mcp
 ```
 
-### Cursor
+### Grok Build (formerly Cursor)
 
-[Add to Cursor](https://cursor.com/install-mcp?name=ryujin-labs&config=eyJ1cmwiOiJodHRwczovL3d3dy5yeXVqaW5sYWJzLm9yZy9hcGkvbWNwIn0%3D) in one click, or use the JSON below.
+[Add to Grok Build](https://cursor.com/install-mcp?name=ryujin-labs&config=eyJ1cmwiOiJodHRwczovL3d3dy5yeXVqaW5sYWJzLm9yZy9hcGkvbWNwIn0%3D) in one click, or use the JSON below.
 
 ### VS Code
 
