@@ -21,6 +21,7 @@
 
 <p align="center">
   <a href="https://www.ryujinlabs.org/mcp">Website</a> ·
+  <a href="https://claude.ai/directory/ryujin-labs">Claude directory</a> ·
   <a href="https://registry.modelcontextprotocol.io/v0/servers?search=org.ryujinlabs">MCP Registry</a> ·
   <a href="https://www.ryujinlabs.org">Ryujin Labs</a>
 </p>
@@ -48,7 +49,7 @@ Every answer links to its page on [ryujinlabs.org](https://www.ryujinlabs.org).
 
 ### Claude
 
-Settings, Connectors, Add custom connector, then paste the server URL.
+Ryujin Labs is in [Claude's connector directory](https://claude.ai/directory/ryujin-labs). Open Settings, Connectors, search for Ryujin Labs and choose Connect.
 
 ### Claude Code
 
