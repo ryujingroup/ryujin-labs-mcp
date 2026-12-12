@@ -10,9 +10,23 @@
 </p>
 
 <p align="center">
+  <a href="https://cursor.com/install-mcp?name=ryujin-labs&config=eyJ1cmwiOiJodHRwczovL3d3dy5yeXVqaW5sYWJzLm9yZy9hcGkvbWNwIn0%3D"><img src="https://cursor.com/deeplink/mcp-install-dark.svg" alt="Add to Cursor" height="32"></a>
+  <a href="https://vscode.dev/redirect/mcp/install?name=ryujin-labs&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fwww.ryujinlabs.org%2Fapi%2Fmcp%22%7D"><img src="https://img.shields.io/badge/VS_Code-Install_Server-0098FF?style=flat-square&logo=visualstudiocode&logoColor=white" alt="Install in VS Code" height="32"></a>
+  <a href="https://insiders.vscode.dev/redirect/mcp/install?name=ryujin-labs&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fwww.ryujinlabs.org%2Fapi%2Fmcp%22%7D&quality=insiders"><img src="https://img.shields.io/badge/VS_Code_Insiders-Install_Server-24bfa5?style=flat-square&logo=visualstudiocode&logoColor=white" alt="Install in VS Code Insiders" height="32"></a>
+</p>
+
+<p align="center">
+  <a href="https://glama.ai/mcp/connectors/org.ryujinlabs/mcp"><img src="https://glama.ai/mcp/connectors/org.ryujinlabs/mcp/badges/score.svg" alt="Ryujin Labs MCP connector on Glama"></a>
+</p>
+
+<p align="center">
   <a href="https://www.ryujinlabs.org/mcp">Website</a> ·
   <a href="https://registry.modelcontextprotocol.io/v0/servers?search=org.ryujinlabs">MCP Registry</a> ·
   <a href="https://www.ryujinlabs.org">Ryujin Labs</a>
+</p>
+
+<p align="center">
+  <img src=".github/demo.gif" alt="Asking Claude for startup credits, answered from Ryujin Labs" width="640">
 </p>
 
 ---
@@ -42,7 +56,15 @@ Settings, Connectors, Add custom connector, then paste the server URL.
 claude mcp add --transport http ryujin-labs https://www.ryujinlabs.org/api/mcp
 ```
 
-### Cursor, VS Code and other clients
+### Cursor
+
+[Add to Cursor](https://cursor.com/install-mcp?name=ryujin-labs&config=eyJ1cmwiOiJodHRwczovL3d3dy5yeXVqaW5sYWJzLm9yZy9hcGkvbWNwIn0%3D) in one click, or use the JSON below.
+
+### VS Code
+
+[Install in VS Code](https://vscode.dev/redirect/mcp/install?name=ryujin-labs&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fwww.ryujinlabs.org%2Fapi%2Fmcp%22%7D) in one click, or use the JSON below.
+
+### Other clients
 
 ```json
 {
@@ -67,6 +89,18 @@ claude mcp add --transport http ryujin-labs https://www.ryujinlabs.org/api/mcp
 | `check_startup_credits` | The credit programs a startup likely qualifies for |
 | `upcoming_events` | Founder events, in person and online |
 | `latest_news` | The latest founder news from Ryujin Labs |
+
+### Prompts
+
+Ready-made starters that show up in apps like Claude:
+
+| Prompt | What it does |
+| --- | --- |
+| `find_startup_credits` | Credit programs your startup likely qualifies for |
+| `startups_in_city` | Startups in a city, optionally by sector |
+| `startup_jobs` | Startup jobs by role and place |
+| `founder_events` | Founder events coming up |
+| `founder_news` | This week's founder news |
 
 ### For your own AI agent
 
