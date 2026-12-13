@@ -1,0 +1,28 @@
+#!/bin/sh
+# Copy of ryujingroup/shared-context guide/dev-loop/commit-msg. Engineering standard page 5.
+# Removes AI co-author lines and "Generated with Claude Code" lines from new commit messages,
+# whichever agent or person wrote them. Zeal, 12 Dec 2026.
+# A Co-Authored-By line goes when its email is an AI company's or a GitHub bot's, or its name is an
+# agent's (Claude, Claude Opus 5.5, Codex, ChatGPT, GPT-5, Copilot, Gemini, Cursor Agent, Devin, Aider).
+# People keep theirs ("Claude Martin" stays). Nothing below a `git commit -v` scissors line changes.
+f="$1"
+tmp="$f.tmp.$$"
+awk '
+  { l = tolower($0); sub(/\r$/, "", l) }
+  sc { line[++n] = $0; next }
+  l ~ /^# -+ >8 -+$/ { sc = 1; line[++n] = $0; next }
+  l ~ /^[[:space:]]*co-authored-by:/ {
+    who = l; sub(/^[[:space:]]*co-authored-by:[[:space:]]*/, "", who)
+    name = who; sub(/[[:space:]]*<.*$/, "", name); sub(/[[:space:]]+$/, "", name)
+    email = ""; if (match(who, /<[^>]*>/)) email = substr(who, RSTART + 1, RLENGTH - 2)
+    if (email ~ /@(anthropic\.com|openai\.com|cursor\.com|cursor\.sh)$/) next
+    if (email ~ /^([0-9]+\+)?copilot@users\.noreply\.github\.com$/ || email ~ /\[bot\]@users\.noreply\.github\.com$/) next
+    if (name ~ /^((openai|anthropic|github|google)[[:space:]]+)?(claude|codex|chatgpt|gpt|copilot|gemini|cursor|devin|aider)([[:space:]-]+(opus|sonnet|haiku|fable|code|agent|cli)([[:space:]-].*)?|[[:space:]-]*[0-9].*)?$/) next
+  }
+  l ~ /^[[:space:]]*(🤖[[:space:]]*)?generated (with|by) \[?claude code\]?/ { next }
+  { line[++n] = $0 }
+  END {
+    if (!sc) while (n > 0 && line[n] ~ /^[[:space:]\r]*$/) n--
+    for (i = 1; i <= n; i++) print line[i]
+  }
+' "$f" > "$tmp" && mv "$tmp" "$f" || { rm -f "$tmp"; echo "commit-msg: could not clean the commit message" >&2; exit 1; }
